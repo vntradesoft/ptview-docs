@@ -1,0 +1,34 @@
+announcement:
+  label: Announcement
+  permalink: /announcement
+  description: Product milestones, major releases, and platform updates.
+
+getting-started:
+  label: Getting Started
+  permalink: /getting-started
+  description: Step-by-step onboarding guides for new PtView Workstation users.
+
+workflow:
+  label: Trading Workflow
+  permalink: /workflow
+  description: End-to-end market analysis, screening, and execution workflows.
+
+alerts:
+  label: Price & Indicator Alerts
+  permalink: /alerts
+  description: Real-time price targets, technical indicator crossovers, Sound, Toast, and Telegram alerts.
+
+backtesting:
+  label: Backtesting & Paper Trading
+  permalink: /backtesting
+  description: Bar Replay, Paper Trading, Prop Challenge drills, and Strategy Lab v2.
+
+ai-automation:
+  label: AI & Automation
+  permalink: /ai-automation
+  description: AI Copilot, /schedule alerts, Telegram bots, and MCP tools.
+
+sdk:
+  label: PTView.SDK
+  permalink: /sdk
+  description: C# custom indicators, Strategy SDK v3, and hot-reload plugins.

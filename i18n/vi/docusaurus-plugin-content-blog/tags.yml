@@ -1,0 +1,34 @@
+announcement:
+  label: Giới thiệu & Cập nhật
+  permalink: /announcement
+  description: Các cột mốc sản phẩm, phiên bản mới và điểm nổi bật của hệ sinh thái PtView.
+
+getting-started:
+  label: Bắt đầu nhanh
+  permalink: /getting-started
+  description: Hướng dẫn từng bước cho người mới làm quen với PtView Workstation.
+
+workflow:
+  label: Quy trình giao dịch
+  permalink: /workflow
+  description: Quy trình thực chiến kết hợp lọc coin, bản đồ nhiệt và tin tức thị trường.
+
+alerts:
+  label: Cảnh báo Giá & Chỉ báo
+  permalink: /alerts
+  description: Cảnh báo mức giá mục tiêu, tín hiệu chỉ báo kỹ thuật, âm thanh, Toast và Telegram.
+
+backtesting:
+  label: Backtest & Paper Trading
+  permalink: /backtesting
+  description: Luyện tập Bar Replay, Paper Trading, Prop Challenge và Strategy Lab v2.
+
+ai-automation:
+  label: AI & Tự động hóa
+  permalink: /ai-automation
+  description: AI Copilot, lệnh /schedule, cảnh báo Telegram và kết nối MCP Server.
+
+sdk:
+  label: PTView.SDK
+  permalink: /sdk
+  description: Tự viết chỉ báo và chiến lược C# với cơ chế hot-reload tách tiến trình.

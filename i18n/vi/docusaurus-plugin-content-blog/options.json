@@ -1,0 +1,14 @@
+{
+  "title": {
+    "message": "PtView Blog",
+    "description": "The title for the blog used in SEO"
+  },
+  "description": {
+    "message": "Giới thiệu sản phẩm, hướng dẫn thực chiến, tự động hóa AI và lập trình PTView.SDK.",
+    "description": "The description for the blog used in SEO"
+  },
+  "sidebar.title": {
+    "message": "Bài Viết Gần Đây",
+    "description": "The label for the left sidebar"
+  }
+}

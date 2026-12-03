@@ -1,0 +1,253 @@
+:root {
+  --ifm-color-primary: #2962ff;
+  --ifm-color-primary-dark: #0f4eff;
+  --ifm-color-primary-darker: #0043ff;
+  --ifm-color-primary-darkest: #0037d2;
+  --ifm-color-primary-light: #4376ff;
+  --ifm-color-primary-lighter: #5180ff;
+  --ifm-color-primary-lightest: #789dff;
+  --ifm-code-font-size: 95%;
+}
+
+[data-theme='dark'] {
+  --ifm-color-primary: #4d7cff;
+  --ifm-background-color: #131722;
+  --ifm-background-surface-color: #1e222d;
+  --ifm-navbar-background-color: #1e222d;
+  --ifm-footer-background-color: #131722;
+}
+
+/* Polished presentation for workstation screenshots */
+.markdown img {
+  display: block;
+  margin: 1.25rem auto;
+  border-radius: 8px;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
+  max-width: 100%;
+  height: auto;
+}
+
+[data-theme='light'] .markdown img {
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.12);
+}
+
+html[data-theme='light'] .markdown img[class*='themedImage--dark'],
+html[data-theme='dark'] .markdown img[class*='themedImage--light'] {
+  display: none !important;
+}
+
+html[data-theme='light'] .markdown img[class*='themedImage--light'],
+html[data-theme='dark'] .markdown img[class*='themedImage--dark'] {
+  display: block !important;
+}
+
+/* Crisp keyboard shortcut keycaps */
+.markdown kbd {
+  background-color: var(--ifm-background-surface-color);
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 4px;
+  box-shadow: inset 0 -1px 0 var(--ifm-color-emphasis-300);
+  font-size: 0.85em;
+  padding: 0.15rem 0.4rem;
+}
+
+/* Center and frame Mermaid diagrams cleanly */
+.docusaurus-mermaid-container {
+  display: flex;
+  justify-content: center;
+  margin: 1.25rem 0;
+  padding: 1rem;
+  border-radius: 8px;
+  background-color: var(--ifm-background-surface-color);
+  border: 1px solid var(--ifm-color-emphasis-200);
+  overflow-x: auto;
+}
+
+/* Hide Vietnamese locale switcher and links when Admin disables VI on Public Docs */
+html[data-ptview-vi-disabled="true"] .navbar__item.dropdown:has(a[href^="/vi"]),
+html[data-ptview-vi-disabled="true"] .menu__list-item:has(a[href^="/vi"]),
+html[data-ptview-vi-disabled="true"] a[href="/vi"],
+html[data-ptview-vi-disabled="true"] a[href^="/vi/"] {
+  display: none !important;
+}
+
+/* Hide commercial Pro/Refund links on Public Docs whenever Admin monetization switch is OFF */
+html[data-ptview-monetization="off"] a[href*="pro-upgrade-and-payment"],
+html[data-ptview-monetization="off"] a[href*="refund-policy"],
+html[data-ptview-monetization="off"] li:has(> a[href*="pro-upgrade-and-payment"]),
+html[data-ptview-monetization="off"] li:has(> a[href*="refund-policy"]),
+html[data-ptview-monetization="off"] [data-pro-only] {
+  display: none !important;
+}
+
+/* Interactive Feature GIF Hover Preview for Community vs. Pro Comparison Table */
+.markdown table.ptv-compare-table tbody tr {
+  transition: background-color 0.14s ease;
+}
+
+.markdown table.ptv-compare-table tbody tr:hover {
+  background-color: rgba(41, 98, 255, 0.08);
+}
+
+.markdown td.ptv-feature-gif-cell {
+  cursor: pointer;
+}
+
+.markdown td.ptv-feature-gif-cell strong {
+  border-bottom: 1px dashed rgba(77, 124, 255, 0.48);
+  padding-bottom: 1px;
+}
+
+.ptv-gif-pill {
+  display: inline-flex;
+  align-items: center;
+  margin-left: 7px;
+  padding: 1px 7px;
+  border-radius: 999px;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  vertical-align: middle;
+  color: #38bdf8;
+  background: rgba(6, 182, 212, 0.14);
+  border: 1px solid rgba(6, 182, 212, 0.38);
+  white-space: nowrap;
+}
+
+[data-theme='light'] .ptv-gif-pill {
+  color: #0369a1;
+  background: rgba(2, 132, 199, 0.10);
+  border-color: rgba(2, 132, 199, 0.34);
+}
+
+.ptv-gif-popover {
+  position: fixed;
+  z-index: 250;
+  width: min(470px, calc(100vw - 24px));
+  background: var(--ifm-background-surface-color, #1e222d);
+  border: 1px solid rgba(56, 189, 248, 0.45);
+  border-radius: 12px;
+  box-shadow: 0 22px 54px rgba(0, 0, 0, 0.48);
+  overflow: hidden;
+  pointer-events: none;
+  opacity: 0;
+  transform: translateY(6px) scale(0.98);
+  transition: opacity 0.15s ease, transform 0.15s ease;
+  visibility: hidden;
+}
+
+.ptv-gif-popover.open {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  visibility: visible;
+}
+
+.ptv-gif-popover-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 9px 13px;
+  border-bottom: 1px solid var(--ifm-color-emphasis-200);
+  background: var(--ifm-background-color, #131722);
+}
+
+.ptv-gif-popover-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ifm-heading-color);
+}
+
+.ptv-gif-popover-tier {
+  font-size: 10.5px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 999px;
+  white-space: nowrap;
+  color: #10b981;
+  background: rgba(16, 185, 129, 0.14);
+  border: 1px solid rgba(16, 185, 129, 0.35);
+}
+
+.ptv-gif-popover-tier[data-tier='pro'] {
+  color: #a78bfa;
+  background: rgba(139, 92, 246, 0.16);
+  border-color: rgba(139, 92, 246, 0.38);
+}
+
+[data-theme='light'] .ptv-gif-popover-tier[data-tier='pro'] {
+  color: #6d28d9;
+}
+
+.ptv-gif-popover-media {
+  background: var(--ifm-background-color, #131722);
+  aspect-ratio: 1040 / 604;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ptv-gif-popover-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.ptv-gif-popover-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 13px;
+  border-top: 1px solid var(--ifm-color-emphasis-200);
+  font-size: 11.5px;
+  color: var(--ifm-color-emphasis-700);
+}
+
+.ptv-gif-popover-zoom {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--ifm-color-primary);
+  white-space: nowrap;
+}
+
+.ptv-gif-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 300;
+  background: rgba(3, 6, 14, 0.85);
+  backdrop-filter: blur(6px);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.ptv-gif-lightbox.open {
+  display: flex;
+}
+
+.ptv-gif-lightbox img {
+  max-width: min(1040px, 94vw);
+  max-height: 88vh;
+  border-radius: 10px;
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.6);
+}
+
+.ptv-gif-lightbox-close {
+  position: fixed;
+  top: 16px;
+  right: 20px;
+  width: 38px;
+  height: 38px;
+  border-radius: 999px;
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  background: #111827;
+  color: #f8fafc;
+  font-size: 22px;
+  line-height: 1;
+  cursor: pointer;
+}
